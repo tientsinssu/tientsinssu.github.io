@@ -1,0 +1,381 @@
+/* Page-specific FT styles for Deribit BTC Options Market Making (matching /post/spx & /post/dh conventions) */
+
+.mm-abstract-card {
+  background: var(--ft-card);
+  border: 1px solid var(--ft-rule);
+  border-left: 4px solid var(--pres-teal);
+  border-radius: 0 6px 6px 0;
+  padding: 15px 18px;
+}
+
+.mm-abstract,
+.mm-prose p,
+.mm-card-copy {
+  margin: 0 0 0.85rem;
+  font-family: var(--ft-serif);
+  font-size: 1.02rem;
+  line-height: 1.66;
+  color: var(--ft-text);
+}
+
+.mm-abstract,
+.mm-card-copy {
+  margin-bottom: 0;
+}
+
+/* Single-line inline stat strip */
+.mm-stat-line {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem;
+  margin-top: 0.9rem;
+  padding: 0.62rem 0.15rem;
+  border-top: 1px solid var(--ft-rule);
+  border-bottom: 1px solid var(--ft-rule);
+  font-family: var(--ft-sans);
+  font-size: clamp(0.71rem, 0.9vw, 0.78rem);
+  line-height: 1.4;
+  color: var(--ft-text);
+  white-space: nowrap;
+}
+
+.mm-stat-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+
+.mm-stat-label {
+  color: var(--ft-muted);
+  font-weight: 500;
+}
+
+.mm-stat-sep {
+  color: var(--ft-rule);
+  user-select: none;
+}
+
+.mm-eq-legend {
+  margin: 4px 0 0;
+  text-align: center;
+  font-family: var(--ft-sans);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ft-muted);
+}
+
+/* ---------- Structural Contrast Table ---------- */
+.mm-table-card {
+  margin: 1rem 0 1.25rem;
+}
+
+.contrast-table th,
+.contrast-table td {
+  text-align: left;
+  padding: 11px 14px;
+  vertical-align: top;
+}
+
+.contrast-table th {
+  width: 225px;
+  font-family: var(--ft-sans);
+  font-weight: 600;
+  color: var(--ft-text);
+  white-space: nowrap;
+}
+
+.contrast-math {
+  display: block;
+  margin-top: 3px;
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: var(--ft-muted);
+}
+
+.contrast-table td {
+  font-family: var(--ft-serif);
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--ft-text);
+}
+
+.contrast-table tr.contrast-accent th,
+.contrast-table tr.contrast-accent td {
+  background: var(--pres-accent-soft);
+}
+
+.contrast-table tr.contrast-accent th {
+  color: var(--ft-accent);
+}
+
+/* ---------- Interactive Plotly Figure ---------- */
+.mm-figure-block {
+  margin: 1.25rem 0 0.5rem;
+}
+
+.mm-figure-tools {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.mm-zoom-btn {
+  border-color: var(--ft-rule);
+  color: var(--ft-muted);
+}
+
+.mm-zoom-btn:hover {
+  border-color: var(--ft-accent);
+  color: var(--ft-accent);
+}
+
+.plotly-canvas {
+  width: 100%;
+  height: 390px;
+}
+
+/* ---------- Progression & Compact Tables ---------- */
+.prog-table th,
+.prog-table td,
+.compact-table th,
+.compact-table td {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.prog-table th:last-child,
+.prog-table td:last-child {
+  white-space: normal;
+}
+
+.prog-table .num,
+.compact-table .num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.prog-table .bar-col {
+  width: 72px;
+  vertical-align: middle;
+}
+
+.rel-track {
+  display: block;
+  width: 58px;
+  height: 6px;
+  background: var(--ft-card);
+  border: 1px solid var(--ft-rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.rel-fill {
+  display: block;
+  height: 100%;
+  background: var(--ft-muted);
+  border-radius: 2px;
+  opacity: 0.55;
+}
+
+.rel-fill-accent {
+  background: var(--ft-accent);
+  opacity: 1;
+}
+
+.presentation-main table tbody tr.row-accent td {
+  background: var(--pres-accent-soft);
+}
+
+.mm-table-note {
+  margin: -0.5rem 0 1.25rem;
+  font-family: var(--ft-sans);
+  font-size: 0.78rem;
+  color: var(--ft-muted);
+}
+
+.mm-pillars {
+  margin-top: 0.4rem;
+}
+
+/* ---------- Appendix Drawer Contents ---------- */
+.mm-appendix-body h3 {
+  margin: 1.35rem 0 0.45rem;
+  font-family: var(--ft-serif-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ft-text);
+}
+
+.mm-appendix-body h3:first-child {
+  margin-top: 0.2rem;
+}
+
+.mm-eq-compact .katex {
+  font-size: 0.98rem;
+}
+
+.mm-drawer-table {
+  margin: 0.75rem 0 1rem;
+  border: 1px solid var(--ft-rule);
+  border-radius: 4px;
+}
+
+.mm-panel-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0.5rem 0;
+}
+
+#panelTable th,
+#panelTable td {
+  padding: 6px 8px;
+  font-size: 0.76rem;
+}
+
+#panelTable th.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+#panelTable th.sortable:hover,
+#panelTable th.sortable.is-sorted {
+  color: var(--ft-accent);
+}
+
+#panelTable tfoot td {
+  padding: 7px 8px;
+  background: var(--ft-card);
+  border-top: 1px solid var(--ft-rule);
+  font-family: var(--pres-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ft-text);
+}
+
+/* ---------- Lightbox Modal ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 27, 24, 0.72);
+  backdrop-filter: blur(5px);
+}
+
+html.dark .lightbox-backdrop {
+  background: rgba(16, 18, 22, 0.84);
+}
+
+.lightbox-dialog {
+  position: relative;
+  width: min(1160px, 95vw);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--ft-bg);
+  border: 1px solid var(--ft-rule);
+  border-radius: 6px;
+  padding: 14px;
+  box-shadow: 0 24px 60px var(--pres-shadow);
+}
+
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--ft-text);
+}
+
+.lightbox-close {
+  appearance: none;
+  background: var(--ft-card);
+  color: var(--ft-text);
+  border: 1px solid var(--ft-rule);
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-family: var(--pres-mono);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  border-color: var(--ft-accent);
+  color: var(--ft-accent);
+}
+
+.lightbox-frame {
+  background: var(--pres-plot-bg);
+  border: 1px solid var(--ft-rule);
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.lightbox-plot {
+  width: 100%;
+  height: min(68vh, 560px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1120px) {
+  .mm-stat-line {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem 0.6rem;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 720px) {
+  .plotly-canvas {
+    height: 310px;
+  }
+
+  .mm-stat-sep {
+    display: none;
+  }
+
+  .mm-stat-line {
+    gap: 0.4rem 0.9rem;
+  }
+
+  .contrast-table th,
+  .contrast-table td {
+    display: block;
+    width: auto;
+    padding: 6px 12px;
+  }
+
+  .contrast-table th {
+    padding-bottom: 2px;
+    border-bottom: 0;
+  }
+
+  .contrast-table td {
+    padding-top: 2px;
+    padding-bottom: 10px;
+  }
+
+  .prog-table .bar-col {
+    display: none;
+  }
+
+  .lightbox {
+    padding: 12px;
+  }
+}

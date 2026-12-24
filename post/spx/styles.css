@@ -1,0 +1,314 @@
+/* Page-specific FT styles for SPX / VIX Joint Smile Calibration (shared base in /css/presentation.css) */
+
+.spx-kpi-kicker {
+  font-family: var(--pres-mono);
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ft-muted);
+}
+
+.spx-abstract-card {
+  background: var(--ft-card);
+  border: 1px solid var(--ft-rule);
+  border-left: 4px solid var(--pres-teal);
+  border-radius: 0 6px 6px 0;
+  padding: 15px 18px;
+}
+
+.spx-abstract,
+.spx-prose p,
+.spx-card-copy {
+  margin: 0 0 0.85rem;
+  font-family: var(--ft-serif);
+  font-size: 1.02rem;
+  line-height: 1.66;
+  color: var(--ft-text);
+}
+
+.spx-abstract,
+.spx-card-copy {
+  margin-bottom: 0;
+}
+
+.spx-eq-legend {
+  margin: 4px 0 0;
+  text-align: center;
+  font-family: var(--ft-sans);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ft-muted);
+}
+
+/* ---------- Structural Contrast Table ---------- */
+.spx-table-card {
+  margin: 1rem 0 1.25rem;
+}
+
+.contrast-table th,
+.contrast-table td {
+  text-align: left;
+  padding: 11px 14px;
+  vertical-align: top;
+}
+
+.contrast-table th {
+  width: 225px;
+  font-family: var(--ft-sans);
+  font-weight: 600;
+  color: var(--ft-text);
+  white-space: nowrap;
+}
+
+.contrast-math {
+  display: block;
+  margin-top: 3px;
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: var(--ft-muted);
+}
+
+.contrast-table td {
+  font-family: var(--ft-serif);
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--ft-text);
+}
+
+.contrast-table tr.contrast-accent th,
+.contrast-table tr.contrast-accent td {
+  background: var(--pres-accent-soft);
+}
+
+.contrast-table tr.contrast-accent th {
+  color: var(--ft-accent);
+}
+
+/* ---------- Interactive Plotly Figure ---------- */
+.spx-figure-block {
+  margin: 1.25rem 0 0.5rem;
+}
+
+.spx-figure-tools {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.spx-zoom-btn {
+  border-color: var(--ft-rule);
+  color: var(--ft-muted);
+}
+
+.spx-zoom-btn:hover {
+  border-color: var(--ft-accent);
+  color: var(--ft-accent);
+}
+
+.plotly-canvas {
+  width: 100%;
+  height: 390px;
+}
+
+.fallback-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 8px;
+}
+
+/* ---------- Speedup Table with Log Bars ---------- */
+.speed-table th,
+.speed-table td,
+.compact-table th,
+.compact-table td {
+  text-align: left;
+}
+
+.speed-table .num,
+.compact-table .num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.speed-table .bar-col {
+  width: 82px;
+  vertical-align: middle;
+}
+
+.log-track {
+  display: block;
+  width: 66px;
+  height: 6px;
+  background: var(--ft-card);
+  border: 1px solid var(--ft-rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.log-fill {
+  display: block;
+  height: 100%;
+  background: var(--ft-muted);
+  border-radius: 2px;
+  opacity: 0.55;
+}
+
+.log-fill-accent {
+  background: var(--ft-accent);
+  opacity: 1;
+}
+
+.presentation-main table tbody tr.row-accent td {
+  background: var(--pres-accent-soft);
+}
+
+.spx-table-note {
+  margin: -0.5rem 0 1.25rem;
+  font-family: var(--ft-sans);
+  font-size: 0.78rem;
+  color: var(--ft-muted);
+}
+
+.spx-pillars {
+  margin-top: 0.4rem;
+}
+
+/* ---------- Appendix Drawer Contents ---------- */
+.spx-appendix-body h3 {
+  margin: 1.35rem 0 0.45rem;
+  font-family: var(--ft-serif-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ft-text);
+}
+
+.spx-appendix-body h3:first-child {
+  margin-top: 0.2rem;
+}
+
+.spx-eq-compact .katex {
+  font-size: 1.02rem;
+}
+
+.spx-drawer-table {
+  margin: 0.75rem 0 1rem;
+  border: 1px solid var(--ft-rule);
+  border-radius: 4px;
+}
+
+.ref-list {
+  margin: 0.4rem 0 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--ft-text);
+}
+
+/* ---------- Lightbox Modal ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 27, 24, 0.72);
+  backdrop-filter: blur(5px);
+}
+
+html.dark .lightbox-backdrop {
+  background: rgba(16, 18, 22, 0.84);
+}
+
+.lightbox-dialog {
+  position: relative;
+  width: min(1160px, 95vw);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--ft-bg);
+  border: 1px solid var(--ft-rule);
+  border-radius: 6px;
+  padding: 14px;
+  box-shadow: 0 24px 60px var(--pres-shadow);
+}
+
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--ft-text);
+}
+
+.lightbox-close {
+  appearance: none;
+  background: var(--ft-card);
+  color: var(--ft-text);
+  border: 1px solid var(--ft-rule);
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-family: var(--pres-mono);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  border-color: var(--ft-accent);
+  color: var(--ft-accent);
+}
+
+.lightbox-frame {
+  background: var(--pres-plot-bg);
+  border: 1px solid var(--ft-rule);
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.lightbox-plot {
+  width: 100%;
+  height: min(68vh, 560px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 720px) {
+  .plotly-canvas {
+    height: 310px;
+  }
+
+  .contrast-table th,
+  .contrast-table td {
+    display: block;
+    width: auto;
+    padding: 6px 12px;
+  }
+
+  .contrast-table th {
+    padding-bottom: 2px;
+    border-bottom: 0;
+  }
+
+  .contrast-table td {
+    padding-top: 2px;
+    padding-bottom: 10px;
+  }
+
+  .speed-table .bar-col {
+    display: none;
+  }
+
+  .lightbox {
+    padding: 12px;
+  }
+}
